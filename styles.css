@@ -365,6 +365,9 @@ section[id],article[id]{scroll-margin-top:96px}
 .foot-brand b{color:#FFC796}
 .foot p{font-size:14px;opacity:.6}
 .foot a{color:#FFC796;font-weight:700;text-decoration:none}
+.foot-nav{display:flex;gap:18px;flex-wrap:wrap}
+.foot-nav a{color:#E8DACD;font-size:14px;opacity:.75}
+.foot-nav a:hover{opacity:1;color:#FFC796}
 
 /* ---------- АНИМАЦИИ ПОЯВЛЕНИЯ ---------- */
 .reveal{opacity:0;transform:translateY(34px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1)}

@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akkusativ или Dativ — 9 предлогов, которые ломают всех | Stellas Deutsch</title>
+<meta name="description" content="Wechselpräpositionen: an, auf, hinter, in, neben, über, unter, vor, zwischen. Пошаговый разбор Wohin/Wo с диаграммами, анимациями и тренажёром. Уровень A2–B1.">
+<link rel="icon" href="../assets/favicon.png">
+<meta property="og:title" content="Akkusativ или Dativ — 9 предлогов, которые ломают всех">
+<meta property="og:description" content="Wohin → Akkusativ. Wo → Dativ. Разбор с анимациями и тренажёром.">
+<meta property="og:image" content="../assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Nunito:wght@400;600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="progress"><span id="progressBar"></span></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="../">
+    <img src="../assets/logo.png" alt="Stellas">
+    <span>Stellas <b>Deutsch</b></span>
+  </a>
+  <nav class="nav-links">
+    <a href="#pravilo">Правило</a>
+    <a href="#karta">Карта</a>
+    <a href="#tablica">Артикли</a>
+    <a href="#glagoly">Глаголы</a>
+    <a href="#lovushki">Ловушки</a>
+    <a href="#trener">Тренажёр</a>
+  </nav>
+  <a class="btn btn-sm" href="#platforma">ПЛАТФОРМА</a>
+</header>
+
+<!-- ==================== HERO ==================== -->
+<section class="hero" id="top">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+
+  <div class="wrap hero-in">
+    <p class="kicker reveal">УРОВЕНЬ A2 → B1 · WECHSELPRÄPOSITIONEN</p>
+
+    <h1 class="disp hero-title">
+      <span class="line"><span class="w akk" data-split>AKKUSATIV</span></span>
+      <span class="line"><span class="or">или</span></span>
+      <span class="line"><span class="w dat" data-split>DATIV</span></span>
+    </h1>
+
+    <p class="hero-sub reveal">Девять предлогов. Один и тот же предлог требует то один падеж, то другой.
+      Всё решает единственный вопрос — и он не про грамматику.</p>
+
+    <div class="preps-line reveal">
+      <span>an</span><span>auf</span><span>hinter</span><span>in</span><span>neben</span>
+      <span>über</span><span>unter</span><span>vor</span><span>zwischen</span>
+    </div>
+
+    <div class="hero-cta reveal">
+      <a class="btn" href="#hook">РАЗОБРАТЬСЯ ЗА 10 МИНУТ</a>
+      <a class="link" href="#trener">Сразу к тренажёру</a>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ХУК ==================== -->
+<section class="post" id="hook">
+  <div class="wrap narrow">
+    <p class="reveal">Год назад я положил ключи на стол. Сказал вслух: <em>Ich lege die Schlüssel auf dem Tisch.</em></p>
+    <p class="reveal">Сосед поправил. <em>Auf den Tisch.</em></p>
+    <p class="reveal">Я говорю, какая разница. Стол один и тот же.</p>
+    <p class="reveal big">Он говорит, разница в том, летят ключи или лежат.</p>
+    <p class="reveal">Я тогда не понял ни слова. Через полгода дошло.</p>
+    <p class="reveal">Сейчас расскажу за десять минут то, что до меня доходило полгода.</p>
+  </div>
+</section>
+
+<!-- ==================== ШАГ 1: СЦЕНА ==================== -->
+<section class="sec" id="pravilo">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="num">01</span>
+      <h2 class="disp title">ВЕСЬ МЕХАНИЗМ В ОДНОЙ КАРТИНКЕ</h2>
+    </div>
+
+    <p class="lead reveal">Немцы называют эти предлоги <b>Wechselpräpositionen</b>. Предлоги-перевёртыши.
+      Один вопрос решает всё. <b class="akk-t">Wohin? Куда?</b> — Akkusativ. <b class="dat-t">Wo? Где?</b> — Dativ.
+      Смотри, как это выглядит.</p>
+
+    <!-- МНОГОСТУПЕНЧАТАЯ АНИМАЦИЯ -->
+    <div class="stage-wrap reveal">
+      <div class="stage" id="stage">
+        <svg class="scene" viewBox="60 95 520 210" aria-label="Мяч и коробка">
+          <defs>
+            <linearGradient id="boxG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#EFE9FB"/><stop offset="1" stop-color="#DCD3F3"/>
+            </linearGradient>
+            <linearGradient id="ballG" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#F9C6D5"/><stop offset="1" stop-color="#E88BA6"/>
+            </linearGradient>
+          </defs>
+
+          <!-- пол -->
+          <line class="floor" x1="80" y1="286" x2="562" y2="286"/>
+
+          <!-- траектория -->
+          <path id="arc" class="arc" d="M 140 260 Q 300 70 452 236"/>
+
+          <!-- задняя стенка коробки -->
+          <path class="box-back" d="M400 200 L520 200 L520 214 L400 214 Z"/>
+          <!-- мяч -->
+          <g id="ballWrap" class="ball-wrap">
+            <g id="ball" class="ball">
+              <circle cx="0" cy="0" r="26" fill="url(#ballG)"/>
+              <circle cx="-8" cy="-9" r="7" fill="#fff" opacity=".55"/>
+            </g>
+          </g>
+          <!-- передняя стенка коробки -->
+          <g id="box" class="box">
+            <path class="box-front" d="M396 208 L524 208 L512 286 L408 286 Z" fill="url(#boxG)"/>
+            <path class="box-lipL" d="M396 208 L380 190 L508 190 L524 208 Z"/>
+            <path class="box-lipR" d="M524 208 L540 190 L540 200 L524 218 Z" opacity=".5"/>
+          </g>
+        </svg>
+
+        <!-- подписи-стадии -->
+        <div class="stage-hud">
+          <div class="stage-steps" id="steps">
+            <span class="st" data-i="1">1 · мяч снаружи</span>
+            <span class="st" data-i="2">2 · бросок</span>
+            <span class="st" data-i="3">3 · смена места</span>
+            <span class="st" data-i="4">4 · падеж</span>
+          </div>
+          <div class="stage-caption" id="caption">
+            <span class="q" id="capQ">?</span>
+            <p class="de" id="capDe">Нажми кнопку, чтобы бросить мяч.</p>
+            <p class="ru" id="capRu"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="stage-ctrl">
+        <button class="btn" id="throwBtn">БРОСИТЬ МЯЧ · WOHIN?</button>
+        <button class="btn btn-ghost" id="restBtn">ОСТАВИТЬ ЛЕЖАТЬ · WO?</button>
+      </div>
+    </div>
+
+    <div class="two-rules">
+      <div class="rule akk reveal">
+        <span class="rule-tag">AKKUSATIV</span>
+        <p class="rule-q">Wohin? — Куда?</p>
+        <p>Есть движение. Объект <b>меняет место</b>. Был снаружи — стал внутри.</p>
+        <p class="rule-ex">Ich lege das Buch <b>auf den</b> Tisch.</p>
+      </div>
+      <div class="rule dat reveal">
+        <span class="rule-tag">DATIV</span>
+        <p class="rule-q">Wo? — Где?</p>
+        <p>Движения нет. Объект <b>просто находится</b>. Где лежал — там и лежит.</p>
+        <p class="rule-ex">Das Buch liegt <b>auf dem</b> Tisch.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ДЕРЕВО РЕШЕНИЙ ==================== -->
+<section class="sec tinted" id="derevo">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="num">02</span>
+      <h2 class="disp title">ДЕРЕВО РЕШЕНИЙ</h2>
+    </div>
+    <p class="lead reveal">Три вопроса. Дальше выбора нет. Нажми «Запустить» — пройдём по веткам.</p>
+
+    <div class="tree-box reveal">
+      <svg class="tree" id="tree" viewBox="0 0 900 430" aria-label="Дерево решений: Akkusativ или Dativ">
+        <!-- связи -->
+        <path class="tl" id="l1" d="M450 82 L450 128"/>
+        <path class="tl" id="l2" d="M450 186 L250 186 L250 232"/>
+        <path class="tl" id="l3" d="M450 186 L650 186 L650 232"/>
+        <path class="tl" id="l4" d="M250 290 L250 336"/>
+        <path class="tl" id="l5" d="M650 290 L650 336"/>
+
+        <!-- узлы -->
+        <g class="tn" id="n1"><rect x="300" y="34" width="300" height="48" rx="24"/><text x="450" y="64">Предлог из девятки?</text></g>
+        <g class="tn" id="n2"><rect x="300" y="138" width="300" height="48" rx="24"/><text x="450" y="168">Задай вопрос к предлогу</text></g>
+        <g class="tn akkn" id="n3"><rect x="110" y="232" width="280" height="58" rx="24"/><text x="250" y="258">Wohin? Куда?</text><text class="sub" x="250" y="278">место меняется</text></g>
+        <g class="tn datn" id="n4"><rect x="510" y="232" width="280" height="58" rx="24"/><text x="650" y="258">Wo? Где?</text><text class="sub" x="650" y="278">место не меняется</text></g>
+        <g class="tn res akkr" id="n5"><rect x="130" y="336" width="240" height="60" rx="30"/><text x="250" y="364">AKKUSATIV</text><text class="sub" x="250" y="384">den · die · das · die</text></g>
+        <g class="tn res datr" id="n6"><rect x="530" y="336" width="240" height="60" rx="30"/><text x="650" y="364">DATIV</text><text class="sub" x="650" y="384">dem · der · dem · den</text></g>
+      </svg>
+      <div class="tree-ctrl">
+        <button class="btn btn-ghost" id="treeAkk">Ветка Wohin</button>
+        <button class="btn btn-ghost" id="treeDat">Ветка Wo</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== КАРТА 9 ПРЕДЛОГОВ ==================== -->
+<section class="sec" id="karta">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="num">03</span>
+      <h2 class="disp title">КАРТА ДЕВЯТИ ПРЕДЛОГОВ</h2>
+    </div>
+    <p class="lead reveal">Каждый предлог это позиция в пространстве. Нажимай — точка переезжает.
+      Так их запоминают глазами, а не списком.</p>
+
+    <div class="map-grid reveal">
+      <svg class="map" id="map" viewBox="30 22 460 330" aria-label="Пространственная карта предлогов">
+        <line class="floor" x1="60" y1="300" x2="470" y2="300"/>
+        <!-- вторая коробка для zwischen -->
+        <g id="box2" class="box2">
+          <rect x="336" y="222" width="88" height="66" rx="8"/>
+        </g>
+        <!-- объект позади коробки -->
+        <circle id="dotBack" class="dot back" cx="260" cy="250" r="17"/>
+        <!-- коробка -->
+        <g class="mbox">
+          <rect x="200" y="222" width="120" height="78" rx="10"/>
+          <line x1="200" y1="240" x2="320" y2="240"/>
+        </g>
+        <!-- объект перед коробкой -->
+        <circle id="dot" class="dot" cx="260" cy="180" r="17"/>
+        <text id="mapLabel" class="mlabel" x="260" y="46">wo?</text>
+      </svg>
+
+      <div class="prep-list" id="prepList"></div>
+    </div>
+
+    <p class="map-hint reveal">Точка это твой предмет. Коробка это ориентир.
+      Восемь предлогов работают с одной коробкой. <b>Zwischen</b> — единственный, которому нужны две.</p>
+  </div>
+</section>
+
+<!-- ==================== ТАБЛИЦА АРТИКЛЕЙ + ГРАФИК ==================== -->
+<section class="sec tinted" id="tablica">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="num">04</span>
+      <h2 class="disp title">ЧТО ПРОИСХОДИТ С АРТИКЛЕМ</h2>
+    </div>
+
+    <div class="matrix-wrap">
+      <div class="matrix reveal" id="matrix">
+        <div class="mrow mhead">
+          <span class="mcell mlab"></span>
+          <span class="mcell mtop">м. род</span>
+          <span class="mcell mtop">ж. род</span>
+          <span class="mcell mtop">ср. род</span>
+          <span class="mcell mtop">мн. ч.</span>
+        </div>
+        <div class="mrow">
+          <span class="mcell mlab">Nominativ</span>
+          <span class="mcell base">der</span><span class="mcell base">die</span>
+          <span class="mcell base">das</span><span class="mcell base">die</span>
+        </div>
+        <div class="mrow rakk">
+          <span class="mcell mlab">Akkusativ</span>
+          <span class="mcell chg" data-from="der">den</span><span class="mcell same">die</span>
+          <span class="mcell same">das</span><span class="mcell same">die</span>
+        </div>
+        <div class="mrow rdat">
+          <span class="mcell mlab">Dativ</span>
+          <span class="mcell chg" data-from="der">dem</span><span class="mcell chg" data-from="die">der</span>
+          <span class="mcell chg" data-from="das">dem</span><span class="mcell chg" data-from="die">den<i>+n</i></span>
+        </div>
+      </div>
+
+      <div class="chart-card reveal">
+        <h3 class="ch-title">Сколько форм реально меняется</h3>
+        <div class="bars" id="bars">
+          <div class="bar-item">
+            <div class="bar-track"><div class="bar akkb" data-val="25"><span>1 из 4</span></div></div>
+            <p class="bar-lab akk-t">Akkusativ</p>
+          </div>
+          <div class="bar-item">
+            <div class="bar-track"><div class="bar datb" data-val="100"><span>4 из 4</span></div></div>
+            <p class="bar-lab dat-t">Dativ</p>
+          </div>
+        </div>
+        <p class="ch-note">В Akkusativ меняется ровно одна клетка. Мужской род, <b>der → den</b>.
+          Остальное как было. В Dativ меняются все четыре.</p>
+        <p class="ch-punch">Поэтому Akkusativ и кажется лёгким. Он и есть лёгкий.
+          Проблема никогда не в нём.</p>
+      </div>
+    </div>
+
+    <div class="fusions reveal">
+      <h3 class="sub-title disp">СЛИЯНИЯ. ПАДЕЖ БЕЗ ПАДЕЖА</h3>
+      <p class="lead">Немцы ленивые. Предлог и артикль они склеивают. И это подарок:
+        по склейке падеж виден сразу, думать не надо.</p>
+      <div class="fus-grid" id="fusGrid"></div>
+      <p class="fus-note"><b class="akk-t">ins, ans, aufs</b> — всегда движение.
+        <b class="dat-t">im, am, vorm</b> — всегда покой. Два слова выдают падеж без всякого падежа.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ГЛАГОЛЫ-ПАРЫ ==================== -->
+<section class="sec" id="glagoly">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="num">05</span>
+      <h2 class="disp title">ПЯТЬ ПАР, КОТОРЫЕ РЕШАЮТ ЗА ТЕБЯ</h2>
+    </div>
+    <p class="lead reveal">Немецкий встроил подсказку прямо в глаголы. Слева — действие, справа — состояние.
+      Левый всегда тянет Akkusativ. Правый всегда тянет Dativ. Наведи на строку.</p>
+
+    <div class="pairs" id="pairs"></div>
+
+    <div class="pair-note reveal">
+      <p>Заметил закономерность? Слева стоят <b>правильные</b> глаголы: legen — legte — gelegt.
+        Справа — <b>неправильные</b>: liegen — lag — gelegen.</p>
+      <p>Это не совпадение. Язык нарочно развёл их по разным типам, чтобы ты не путал действие и состояние.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ЛОВУШКИ ==================== -->
+<section class="sec dark" id="lovushki">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="num">06</span>
+      <h2 class="disp title">ТРИ ЛОВУШКИ</h2>
+    </div>
+
+    <div class="traps">
+      <article class="trap reveal">
+        <span class="tnum">01</span>
+        <h3>Движение есть, а Dativ всё равно</h3>
+        <p class="tex bad"><em>Ich laufe im Park.</em> Я бегаю в парке.</p>
+        <p>Ноги двигаются. Пот льётся. А падеж — Dativ. Почему?</p>
+        <p class="tfix">Потому что я <b>не меняю место</b>. В парке был, в парке и остался. Бегаю внутри границы.</p>
+        <p class="tex good"><em>Ich laufe in den Park.</em> Бегу в парк. Снаружи внутрь. Граница пересечена — Akkusativ.</p>
+        <p class="tpunch">Вопрос не «двигаешься ли ты». Вопрос «меняешь ли ты место».</p>
+      </article>
+
+      <article class="trap reveal">
+        <span class="tnum">02</span>
+        <h3>hängen. Один глагол, две жизни</h3>
+        <p class="tex good"><em>Ich hänge das Bild <b>an die</b> Wand.</em> Вешаю. Движение. Akkusativ.</p>
+        <p class="tex good"><em>Das Bild hängt <b>an der</b> Wand.</em> Висит. Покой. Dativ.</p>
+        <p>В инфинитиве одно слово. А в прошедшем расходятся:</p>
+        <p class="tfix">hängte — gehängt (вешал) против hing — gehangen (висел).</p>
+        <p class="tpunch">То же самое со stecken. Сунул или торчит — разные падежи.</p>
+      </article>
+
+      <article class="trap reveal">
+        <span class="tnum">03</span>
+        <h3>Предлог ушёл из пространства</h3>
+        <p>Эти же предлоги работают со временем и абстракциями. И там правило Wohin/Wo не действует вообще.</p>
+        <p class="tex good"><em>vor dem Krieg</em> — до войны. Dativ, хотя никакого «где».</p>
+        <p class="tex good"><em>Ich denke an dich</em> — думаю о тебе. Akkusativ, хотя никакого движения.</p>
+        <p class="tfix">Правило Wohin/Wo работает <b>только в физическом пространстве</b>.</p>
+        <p class="tpunch">Ушёл предлог в абстракцию — учи всю фразу целиком. Не выводи логикой.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ЧИТ ==================== -->
+<section class="sec cheat" id="cheat">
+  <div class="wrap narrow">
+    <p class="script reveal">Твой родной язык — чит</p>
+    <h2 class="disp title big reveal">РУССКИЙ ПОДСКАЗЫВАЕТ</h2>
+
+    <div class="cheat-box reveal">
+      <div class="cheat-row">
+        <span class="cq akk">Куда?</span>
+        <span class="ca">на стол · в коробку · под кровать</span>
+        <span class="cr akk">винительный → Akkusativ</span>
+      </div>
+      <div class="cheat-row">
+        <span class="cq dat">Где?</span>
+        <span class="ca">на столе · в коробке · под кроватью</span>
+        <span class="cr dat">предложный → Dativ</span>
+      </div>
+    </div>
+
+    <p class="reveal center">Совпадает не всегда, но очень часто. Сомневаешься — переведи на русский
+      и задай вопрос «куда» или «где». В большинстве бытовых фраз это спасает.</p>
+    <p class="reveal center small">Там, где предлог ушёл в абстракцию, чит не работает. Смотри ловушку номер три.</p>
+  </div>
+</section>
+
+<!-- ==================== ТРЕНАЖЁР ==================== -->
+<section class="sec tinted" id="trener">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="num">07</span>
+      <h2 class="disp title">ТРЕНАЖЁР</h2>
+    </div>
+    <p class="lead reveal">Восемь предложений, четыре типа сложности. График справа собирается
+      из твоих ответов — сразу видно, какая тема провисает.</p>
+
+    <div class="trainer">
+      <div class="card reveal">
+        <div class="q-top">
+          <span class="q-count" id="qCount">1 / 8</span>
+          <span class="q-cat" id="qCat">—</span>
+        </div>
+        <div class="q-track"><span id="qBar"></span></div>
+        <p class="q-text" id="qText">—</p>
+        <div class="q-opts" id="qOpts"></div>
+        <p class="q-fb" id="qFb"></p>
+        <button class="btn" id="qNext">ДАЛЬШЕ</button>
+      </div>
+
+      <div class="card reveal">
+        <h3 class="ch-title">Твой результат по темам</h3>
+        <div class="res-chart" id="resChart"></div>
+        <div class="res-total">
+          <div class="donut" id="donut">
+            <svg viewBox="0 0 120 120">
+              <circle class="dbg" cx="60" cy="60" r="52"/>
+              <circle class="dfg" id="dfg" cx="60" cy="60" r="52"/>
+            </svg>
+            <span class="dtxt" id="dtxt">0%</span>
+          </div>
+          <p class="res-note" id="resNote">Ответь на первый вопрос — график оживёт.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ИТОГ ==================== -->
+<section class="post final">
+  <div class="wrap narrow">
+    <p class="reveal big">Девять предлогов. Один вопрос. Wohin или Wo.</p>
+    <p class="reveal">Не учи таблицу падежей. Учи движение.</p>
+    <p class="reveal">Мяч летит в коробку — Akkusativ. Мяч лежит в коробке — Dativ.</p>
+    <p class="reveal">Всё остальное — детали, которые дойдут сами.</p>
+  </div>
+</section>
+
+<!-- ==================== ПЛАТФОРМА ==================== -->
+<section class="promo" id="platforma">
+  <div class="wrap">
+    <p class="script reveal">Это был один разбор. А теперь</p>
+    <h2 class="disp promo-title reveal">ПЛАТФОРМА STELLAS</h2>
+    <p class="promo-sub reveal">Весь немецкий от A0 до C1 в одном месте. Падежи, предлоги, глаголы —
+      всё разложено по уровням и уже собрано.</p>
+
+    <div class="stats">
+      <div class="stat reveal"><b class="count" data-to="340">0</b><span>+ гайдов A0–C1</span></div>
+      <div class="stat reveal"><b class="count" data-to="7500">0</b><span>+ слов с озвучкой</span></div>
+      <div class="stat reveal"><b class="count" data-to="200">0</b><span>+ ресурсов для погружения</span></div>
+      <div class="stat reveal"><b class="count" data-to="100">0</b><span>+ студентов клубов</span></div>
+    </div>
+
+    <div class="pfeat">
+      <article class="pf reveal"><span>📘</span><h3>110+ гайдов по грамматике</h3><p>Объяснение, видео, упражнение и разбор ответов в каждом.</p></article>
+      <article class="pf reveal"><span>🔊</span><h3>7500+ слов с озвучкой</h3><p>Транскрипция, перевод, пример. Цвет рода виден сразу.</p></article>
+      <article class="pf reveal"><span>🧩</span><h3>Тренажёры и трекер</h3><p>Флеш-карты, пазл из фраз, экзамены, прогресс в Notion.</p></article>
+      <article class="pf reveal"><span>🤖</span><h3>Чат с ИИ-собеседником</h3><p>Пишешь на немецком — отвечает в образе. Практика без препода.</p></article>
+    </div>
+
+    <div class="shots">
+      <figure class="reveal"><img loading="lazy" src="../assets/platform/p4-words.jpg" alt="Карточки слов с озвучкой"></figure>
+      <figure class="reveal"><img loading="lazy" src="../assets/platform/p5-builder.jpg" alt="Sentence Builder"></figure>
+      <figure class="reveal"><img loading="lazy" src="../assets/platform/p8-situations.jpg" alt="Ситуации и диалоги"></figure>
+    </div>
+
+    <div class="pricing reveal">
+      <div class="pr-left">
+        <span class="pr-flag">A0 → C1, обе платформы</span>
+        <p class="pr-num"><s>40 €</s> 30 <i>€</i></p>
+        <ul>
+          <li>Доступ навсегда. Покупаешь один раз</li>
+          <li>Платформа A0–A2 на украинском в подарок</li>
+          <li>Все будущие обновления бесплатно</li>
+        </ul>
+        <p class="pr-warn">После добавления новых функций цена вырастет до 50 €. Кто внутри — получит всё бесплатно.</p>
+      </div>
+      <div class="pr-right">
+        <a class="btn btn-wide" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">ПОЛУЧИТЬ ДОСТУП</a>
+        <a class="btn btn-wide btn-ghost" href="https://t.me/stellas_d" target="_blank" rel="noopener">КАНАЛ В TELEGRAM</a>
+        <p class="pr-small">Не знаешь свой уровень? Напиши в Telegram — подскажем, с чего начать.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="fb"><img src="../assets/logo.png" alt="Stellas"><span>Stellas <b>Deutsch</b></span></div>
+    <nav class="foot-nav">
+      <a href="../">Weil · Da · Obwohl</a>
+      <a href="./">Akkusativ или Dativ</a>
+    </nav>
+    <a class="tg" href="https://t.me/stellas_d" target="_blank" rel="noopener">@stellas_d</a>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
