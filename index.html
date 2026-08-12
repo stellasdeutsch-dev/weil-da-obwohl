@@ -18,6 +18,20 @@
 
 <div class="scroll-progress"><span id="progressBar"></span></div>
 
+<!-- ============ МАРШРУТ ПОЛЁТА (боковой рельс) ============ -->
+<aside class="rail" id="rail" aria-hidden="true">
+  <svg class="rail-svg" viewBox="0 0 70 560" preserveAspectRatio="xMidYMin meet">
+    <path id="railPath" class="rail-line" d="M35 14 C 6 110, 64 190, 35 286 S 6 420, 35 546"/>
+    <path id="railTrail" class="rail-trail" d="M35 14 C 6 110, 64 190, 35 286 S 6 420, 35 546"/>
+    <g id="railDots"></g>
+    <g id="railPlane" class="rail-plane">
+      <circle r="13" class="rp-glow"/>
+      <path class="rp-body" d="M0 -10 L7 8 L0 4 L-7 8 Z"/>
+    </g>
+  </svg>
+  <div class="rail-label" id="railLabel"><span>ВЫЛЕТ</span></div>
+</aside>
+
 <!-- ============ ПОСАДОЧНЫЙ ТАЛОН / ЛЕНТА ============ -->
 <div class="ticket-strip">
   <div class="ticket-marquee" id="marquee">
@@ -165,6 +179,14 @@
 
 <!-- ============ ТРИ СОЮЗА ============ -->
 <section class="step peach" id="troe">
+  <div class="flyby" data-stop="ТРИ СОЮЗА">
+    <svg class="fb-svg" viewBox="0 0 1200 110" preserveAspectRatio="none" aria-hidden="true">
+      <path class="fb-trail" d="M-20 86 C 320 86, 640 30, 1220 24"/>
+    </svg>
+    <span class="fb-plane">✈</span>
+    <span class="fb-pin"></span>
+    <span class="fb-badge"><i>следующая остановка</i><b>ТРИ СОЮЗА</b></span>
+  </div>
   <div class="wrap">
     <p class="script script-lead reveal">Дальше по одному</p>
     <h2 class="display sec-title big-title reveal">ТРИ СОЮЗА</h2>
@@ -245,11 +267,60 @@
       <p>… <b>obwohl</b> ich müde <span class="v">bin</span>.</p>
     </div>
     <p class="center-note reveal">Запомнил один раз. Работает три раза.</p>
+
+    <!-- ДИАГРАММА: ГДЕ СТОИТ ГЛАГОЛ -->
+    <div class="slotmap reveal" id="slotmap">
+      <h3 class="slotmap-title">Где сидит глагол в трёх случаях</h3>
+
+      <div class="sm-row" data-row="0">
+        <span class="sm-tag">Главное</span>
+        <div class="sm-slots">
+          <span class="sm-s">Ich</span>
+          <span class="sm-s sm-verb">bin</span>
+          <span class="sm-s">krank</span>
+          <span class="sm-s sm-empty"></span>
+        </div>
+        <span class="sm-note">место <b>2</b></span>
+      </div>
+
+      <div class="sm-row" data-row="1">
+        <span class="sm-tag">Придаточное</span>
+        <div class="sm-slots">
+          <span class="sm-s sm-conj">weil</span>
+          <span class="sm-s">ich</span>
+          <span class="sm-s">krank</span>
+          <span class="sm-s sm-verb">bin</span>
+        </div>
+        <span class="sm-note">в <b>конец</b></span>
+      </div>
+
+      <div class="sm-row" data-row="2">
+        <span class="sm-tag">Придаточное впереди</span>
+        <div class="sm-slots">
+          <span class="sm-s sm-block">Weil ich krank bin</span>
+          <span class="sm-s sm-verb">bleibe</span>
+          <span class="sm-s">ich</span>
+          <span class="sm-s">zu Hause</span>
+        </div>
+        <span class="sm-note">снова место <b>2</b></span>
+      </div>
+
+      <div class="sm-track"><span class="sm-runner" id="smRunner"></span></div>
+      <p class="slotmap-cap">Синим подсвечен глагол. Смотри, как он ездит по строке — и всё встанет на место.</p>
+    </div>
   </div>
 </section>
 
 <!-- ============ ПОДВОХ: ИНВЕРСИЯ ============ -->
 <section class="step dark" id="podvoh">
+  <div class="flyby fb-alt" data-stop="ПОДВОХ">
+    <svg class="fb-svg" viewBox="0 0 1200 110" preserveAspectRatio="none" aria-hidden="true">
+      <path class="fb-trail" d="M1220 84 C 880 84, 560 32, -20 26"/>
+    </svg>
+    <span class="fb-plane">✈</span>
+    <span class="fb-pin"></span>
+    <span class="fb-badge"><i>следующая остановка</i><b>ПОДВОХ</b></span>
+  </div>
   <div class="wrap">
     <div class="step-head reveal">
       <span class="step-num">03</span>
@@ -285,10 +356,76 @@
 </section>
 
 <!-- ============ ОШИБКИ ============ -->
-<section class="step sand" id="oshibki">
+<!-- ============ СРАВНЕНИЕ ЧЕТЫРЁХ ============ -->
+<section class="step sand" id="sravnenie">
   <div class="wrap">
     <div class="step-head reveal">
       <span class="step-num">04</span>
+      <h2 class="display sec-title">ЧЕТЫРЕ СОЮЗА В ОДНОЙ ТАБЛИЦЕ</h2>
+    </div>
+    <p class="reveal cmp-lead">Три наших плюс denn, потому что его путают с weil чаще всего.
+      Клетки заполняются по очереди — смотри, где ломается строй.</p>
+
+    <div class="cmp reveal" id="cmp">
+      <div class="cmp-row cmp-head">
+        <span class="cmp-lab"></span>
+        <span class="cmp-c cmp-w">weil</span>
+        <span class="cmp-c cmp-w">da</span>
+        <span class="cmp-c cmp-w cmp-alt">denn</span>
+        <span class="cmp-c cmp-w">obwohl</span>
+      </div>
+      <div class="cmp-row">
+        <span class="cmp-lab">Что вводит</span>
+        <span class="cmp-c">причина</span><span class="cmp-c">причина</span>
+        <span class="cmp-c">причина</span><span class="cmp-c hi">уступка</span>
+      </div>
+      <div class="cmp-row">
+        <span class="cmp-lab">Гонит глагол в конец</span>
+        <span class="cmp-c yes">да</span><span class="cmp-c yes">да</span>
+        <span class="cmp-c no">нет</span><span class="cmp-c yes">да</span>
+      </div>
+      <div class="cmp-row">
+        <span class="cmp-lab">Может открывать фразу</span>
+        <span class="cmp-c yes">да</span><span class="cmp-c yes">чаще всего</span>
+        <span class="cmp-c no">никогда</span><span class="cmp-c yes">да</span>
+      </div>
+      <div class="cmp-row">
+        <span class="cmp-lab">Порядок после союза</span>
+        <span class="cmp-c">подл. … глагол</span><span class="cmp-c">подл. … глагол</span>
+        <span class="cmp-c no">как в главном</span><span class="cmp-c">подл. … глагол</span>
+      </div>
+    </div>
+
+    <p class="cmp-punch reveal">Один столбец выбивается. <b>Denn ничего не двигает.</b>
+      Он просто сцепляет два обычных предложения и уходит.</p>
+
+    <!-- ШКАЛА РЕГИСТРА -->
+    <div class="scale reveal" id="scale">
+      <h3 class="scale-title">Weil или da — вопрос не правила, а звучания</h3>
+      <div class="scale-bar">
+        <span class="scale-axis"></span>
+        <span class="scale-mark m-weil" data-pos="26"><b>weil</b><i>разговор, объяснение вслух</i></span>
+        <span class="scale-mark m-da" data-pos="76"><b>da</b><i>письмо, заявление, отчёт</i></span>
+      </div>
+      <div class="scale-ends"><span>живая речь</span><span>письменный текст</span></div>
+      <p class="scale-note">Грамматика у них одинаковая. Разница только в том, как фраза ощущается.
+        Weil сообщает новость. Da напоминает то, что и так известно.</p>
+    </div>
+  </div>
+</section>
+
+<section class="step sand" id="oshibki">
+  <div class="flyby" data-stop="ОШИБКИ">
+    <svg class="fb-svg" viewBox="0 0 1200 110" preserveAspectRatio="none" aria-hidden="true">
+      <path class="fb-trail" d="M-20 86 C 320 86, 640 30, 1220 24"/>
+    </svg>
+    <span class="fb-plane">✈</span>
+    <span class="fb-pin"></span>
+    <span class="fb-badge"><i>следующая остановка</i><b>ОШИБКИ</b></span>
+  </div>
+  <div class="wrap">
+    <div class="step-head reveal">
+      <span class="step-num">05</span>
       <h2 class="display sec-title">ПЯТЬ СПОСОБОВ ОБЛАЖАТЬСЯ</h2>
     </div>
 
@@ -350,9 +487,17 @@
 
 <!-- ============ ТРЕНАЖЁР ============ -->
 <section class="step peach" id="trener">
+  <div class="flyby fb-alt" data-stop="ТРЕНАЖЁР">
+    <svg class="fb-svg" viewBox="0 0 1200 110" preserveAspectRatio="none" aria-hidden="true">
+      <path class="fb-trail" d="M1220 84 C 880 84, 560 32, -20 26"/>
+    </svg>
+    <span class="fb-plane">✈</span>
+    <span class="fb-pin"></span>
+    <span class="fb-badge"><i>посадка</i><b>ТРЕНАЖЁР</b></span>
+  </div>
   <div class="wrap">
     <div class="step-head reveal">
-      <span class="step-num">05</span>
+      <span class="step-num">06</span>
       <h2 class="display sec-title">ТРЕНАЖЁР</h2>
     </div>
 
@@ -372,14 +517,36 @@
 
       <!-- КВИЗ -->
       <div class="tr-card reveal">
-        <h3 class="tr-title">Квиз на 5 вопросов</h3>
+        <div class="quiz-top">
+          <h3 class="tr-title">Квиз на 8 вопросов</h3>
+          <span class="quiz-cat" id="quizCat">—</span>
+        </div>
         <div class="quiz-progress"><span id="quizBar"></span></div>
         <p class="quiz-q" id="quizQ">—</p>
         <div class="quiz-opts" id="quizOpts"></div>
         <p class="tr-feedback" id="quizFeedback"></p>
         <div class="tr-actions">
-          <span class="quiz-score" id="quizScore">0 / 5</span>
+          <span class="quiz-score" id="quizScore">0 / 8</span>
           <button class="pill magnet" id="quizNext">ДАЛЬШЕ <span class="ar">➤</span></button>
+        </div>
+      </div>
+
+      <!-- ЖИВОЙ ГРАФИК РЕЗУЛЬТАТА -->
+      <div class="tr-card tr-wide reveal">
+        <h3 class="tr-title">Разбор полёта</h3>
+        <p class="tr-task">График собирается из твоих ответов. Видно, какая тема провисает.</p>
+        <div class="res-wrap">
+          <div class="res-bars" id="resBars"></div>
+          <div class="res-side">
+            <div class="gauge" id="gauge">
+              <svg viewBox="0 0 130 130">
+                <circle class="g-bg" cx="65" cy="65" r="56"/>
+                <circle class="g-fg" id="gFg" cx="65" cy="65" r="56"/>
+              </svg>
+              <span class="g-txt" id="gTxt">0%</span>
+            </div>
+            <p class="res-note" id="resNote">Ответь на первый вопрос — приборы оживут.</p>
+          </div>
         </div>
       </div>
     </div>
