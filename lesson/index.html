@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weil, da, obwohl — разбор за 10 минут | Stellas Deutsch</title>
+<meta name="description" content="Три немецких союза, которые отправляют глагол в конец. Пошаговый разбор weil, da и obwohl с анимациями, тренажёром и квизом. Уровень B1.">
+<link rel="icon" href="../assets/favicon.png">
+<meta property="og:title" content="Weil, da, obwohl — разбор за 10 минут">
+<meta property="og:description" content="Три слова, которые отправляют глагол в конец. Пошаговый разбор с тренажёром.">
+<meta property="og:image" content="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<div class="scroll-progress"><span id="progressBar"></span></div>
+
+<!-- ============ МАРШРУТ ПОЛЁТА (боковой рельс) ============ -->
+<aside class="rail" id="rail" aria-hidden="true">
+  <svg class="rail-svg" viewBox="0 0 70 560" preserveAspectRatio="xMidYMin meet">
+    <path id="railPath" class="rail-line" d="M35 14 C 6 110, 64 190, 35 286 S 6 420, 35 546"/>
+    <path id="railTrail" class="rail-trail" d="M35 14 C 6 110, 64 190, 35 286 S 6 420, 35 546"/>
+    <g id="railDots"></g>
+    <g id="railPlane" class="rail-plane">
+      <circle r="13" class="rp-glow"/>
+      <path class="rp-body" d="M0 -10 L7 8 L0 4 L-7 8 Z"/>
+    </g>
+  </svg>
+  <div class="rail-label" id="railLabel"><span>ВЫЛЕТ</span></div>
+</aside>
+
+<!-- ============ ПОСАДОЧНЫЙ ТАЛОН / ЛЕНТА ============ -->
+<div class="ticket-strip">
+  <div class="ticket-marquee" id="marquee">
+    <div class="ticket-track">
+      <span class="tk"><b>СТАТУС</b> ВЫЛЕТЕЛ</span>
+      <span class="tk"><b>УРОВЕНЬ</b> B1</span>
+      <span class="tk"><b>ТЕМАТИКА</b> ПРИДАТОЧНЫЕ</span>
+      <span class="tk"><b>РЕЙС</b> WEIL · DA · OBWOHL</span>
+      <span class="tk"><b>АВТОР</b> ШЫНГЫС</span>
+      <span class="tk"><b>ЗАМЕТКА</b> ГЛАГОЛ В КОНЦЕ</span>
+      <span class="tk"><b>ВРЕМЯ</b> 10 МИНУТ</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============ НАВИГАЦИЯ ============ -->
+<header class="nav" id="nav">
+  <a class="brand" href="#top">
+    <img src="../assets/logo.png" alt="Stellas">
+    <span>Stellas <b>Deutsch</b></span>
+  </a>
+  <nav class="nav-links">
+    <a href="#pravilo">Правило</a>
+    <a href="#weil">Weil</a>
+    <a href="#da">Da</a>
+    <a href="#obwohl">Obwohl</a>
+    <a href="#oshibki">Ошибки</a>
+    <a href="#trener">Тренажёр</a>
+  </nav>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="sky"></div>
+  <div class="cloud c1" data-par="0.18"></div>
+  <div class="cloud c2" data-par="0.32"></div>
+  <div class="cloud c3" data-par="0.12"></div>
+  <div class="plane" data-par="0.45">✈</div>
+
+  <div class="hero-inner">
+    <p class="kicker reveal">ГРАММАТИКА · УРОВЕНЬ B1 · РАЗБОР</p>
+
+    <h1 class="display split" data-split>СОЮЗЫ</h1>
+    <div class="hero-row">
+      <h2 class="display display-2 split" data-split>WEIL DA OBWOHL</h2>
+      <div class="hero-note reveal">
+        <span class="script">три слова,</span>
+        <p>которые берут глагол<br>за шиворот и тащат<br>в конец предложения</p>
+      </div>
+    </div>
+
+    <!-- посадочный талон -->
+    <div class="boarding reveal">
+      <div class="bp-left">
+        <div class="bp-title">
+          <span class="display bp-word">РАЗБОР</span>
+          <span class="bp-plane">✈</span>
+        </div>
+        <div class="bp-grid">
+          <div class="bp-cell"><small>Задача:</small><span class="hand">Понять придаточные</span></div>
+          <div class="bp-cell"><small>Уровень:</small><span>B1</span></div>
+          <div class="bp-cell"><small>Шагов:</small><span class="count" data-to="6">0</span></div>
+          <div class="bp-cell"><small>Союзов:</small><span class="count" data-to="3">0</span></div>
+          <div class="bp-cell"><small>Формат:</small><span>Пошагово</span></div>
+          <div class="bp-cell"><small>Время:</small><span class="hand">10 минут</span></div>
+        </div>
+        <div class="bp-cta">
+          <a href="#intro" class="pill magnet">НАЧАТЬ РАЗБОР <span class="ar">➤</span></a>
+          <a href="#trener" class="ghost">Сразу к тренажёру</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint reveal"><span></span>листай</div>
+</section>
+
+<!-- ============ ИНТРО-ПОСТ ============ -->
+<section class="post" id="intro">
+  <div class="wrap narrow">
+    <p class="reveal">Учил немецкий. Дошёл до придаточных. Почувствовал власть над языком.</p>
+    <p class="reveal">Сказал вслух: <em>Ich bleibe zu Hause, weil ich bin krank.</em></p>
+    <p class="reveal">Немец посмотрел на меня. Молча. Так смотрят на человека, который надел ботинки не на ту ногу.</p>
+    <p class="reveal big">Оказалось, у немцев есть три слова, после которых предложение выворачивается наизнанку.</p>
+    <p class="reveal">Weil. Da. Obwohl.</p>
+    <p class="reveal">Я потратил на них две недели. Расскажу за десять минут.</p>
+  </div>
+</section>
+
+<!-- ============ ШАГ 1: ПРАВИЛО ============ -->
+<section class="step sand" id="pravilo">
+  <div class="wrap">
+    <div class="step-head reveal">
+      <span class="step-num">01</span>
+      <h2 class="display sec-title">ОДНО ПРАВИЛО НА ТРОИХ</h2>
+    </div>
+
+    <div class="cols">
+      <div class="col reveal">
+        <p>Забудь пока про переводы. Сначала механика.</p>
+        <p>Все три слова открывают придаточное. Придаточное это половина предложения, которая живёт по своим законам.</p>
+        <p>Закон один. <b>Глагол уезжает в конец.</b></p>
+        <p><em>Ich bin krank.</em> Глагол на втором месте. Всё спокойно.</p>
+        <p><em>… weil ich krank bin.</em> Глагол в конце. Всё перевернулось.</p>
+        <p>Немецкий не спрашивает разрешения. Он просто берёт глагол за шиворот и тащит в конец строки.</p>
+      </div>
+
+      <!-- ИНТЕРАКТИВНАЯ АНИМАЦИЯ ПЕРЕЛЁТА ГЛАГОЛА -->
+      <div class="col reveal">
+        <div class="lab">
+          <div class="lab-top">
+            <span class="lab-tag" id="labTag">ГЛАВНОЕ ПРЕДЛОЖЕНИЕ</span>
+            <span class="lab-hint">нажми на кнопку ↓</span>
+          </div>
+
+          <div class="chips" id="flipRow">
+            <span class="chip chip-conj is-hidden" data-role="conj">weil</span>
+            <span class="chip" data-role="subj">ich</span>
+            <span class="chip chip-verb" data-role="verb">bin</span>
+            <span class="chip" data-role="rest">krank</span>
+          </div>
+
+          <div class="lab-track">
+            <div class="lab-line"></div>
+            <div class="lab-flag" id="labFlag">место глагола</div>
+          </div>
+
+          <button class="pill pill-wide magnet" id="flipBtn">ДОБАВИТЬ WEIL <span class="ar">➤</span></button>
+          <p class="lab-cap" id="labCap">Глагол <b>bin</b> сидит на втором месте. Обычное предложение.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ТРИ СОЮЗА ============ -->
+<section class="step peach" id="troe">
+  <div class="flyby" data-stop="ТРИ СОЮЗА">
+    <svg class="fb-svg" viewBox="0 0 1200 110" preserveAspectRatio="none" aria-hidden="true">
+      <path class="fb-trail" d="M-20 86 C 320 86, 640 30, 1220 24"/>
+    </svg>
+    <span class="fb-plane">✈</span>
+    <span class="fb-pin"></span>
+    <span class="fb-badge"><i>следующая остановка</i><b>ТРИ СОЮЗА</b></span>
+  </div>
+  <div class="wrap">
+    <p class="script script-lead reveal">Дальше по одному</p>
+    <h2 class="display sec-title big-title reveal">ТРИ СОЮЗА</h2>
+
+    <div class="triple">
+      <article class="tcard tilt reveal" id="weil">
+        <div class="tcard-top">
+          <span class="tcard-word">weil</span>
+          <span class="tcard-badge">причина</span>
+        </div>
+        <p class="tcard-ru">потому что</p>
+        <p>Самое честное слово из трёх. Отвечает на вопрос <em>warum</em>. Прямо, в лоб, без реверансов.</p>
+        <div class="ex">
+          <p class="de">Ich bleibe zu Hause, <b>weil</b> ich krank <b class="v">bin</b>.</p>
+          <p class="ru">Я остаюсь дома, потому что я болен.</p>
+        </div>
+        <p class="tcard-foot">Сомневаешься, какой союз брать? Бери weil. Он никогда не звучит неуместно.</p>
+      </article>
+
+      <article class="tcard tilt reveal" id="da">
+        <div class="tcard-top">
+          <span class="tcard-word">da</span>
+          <span class="tcard-badge">причина-фон</span>
+        </div>
+        <p class="tcard-ru">так как</p>
+        <p>Та же причина, другой голос. Разница не в грамматике. Разница в интонации.</p>
+        <div class="ex">
+          <p class="de"><b>Da</b> ich krank <b class="v">bin</b>, bleibe ich zu Hause.</p>
+          <p class="ru">Так как я болен, я остаюсь дома.</p>
+        </div>
+        <p class="tcard-foot">Weil сообщает новость. Da напоминает то, что и так все знают. Weil в разговоре. Da в документе.</p>
+      </article>
+
+      <article class="tcard tilt reveal" id="obwohl">
+        <div class="tcard-top">
+          <span class="tcard-word">obwohl</span>
+          <span class="tcard-badge">уступка</span>
+        </div>
+        <p class="tcard-ru">хотя</p>
+        <p>И это не причина. Совсем. Причина объясняет, почему что-то произошло. Уступка объясняет, почему это <em>не должно было</em> произойти. Но произошло.</p>
+        <div class="ex">
+          <p class="de">Ich gehe spazieren, <b>obwohl</b> ich müde <b class="v">bin</b>.</p>
+          <p class="ru">Я иду гулять, хотя я устал.</p>
+        </div>
+        <p class="tcard-foot">Weil работает по логике. Obwohl работает вопреки логике.</p>
+      </article>
+    </div>
+
+    <div class="onelines reveal">
+      <span>Weil сообщает.</span>
+      <span>Da напоминает.</span>
+      <span>Obwohl спорит.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ФОРМУЛА ============ -->
+<section class="step sand" id="formula">
+  <div class="wrap">
+    <div class="step-head reveal">
+      <span class="step-num">02</span>
+      <h2 class="display sec-title">СХЕМА. ОДНА НА ТРОИХ</h2>
+    </div>
+
+    <div class="formula reveal">
+      <div class="fbox f1"><small>союз</small><b>weil / da / obwohl</b></div>
+      <span class="plus">+</span>
+      <div class="fbox f2"><small>подлежащее</small><b>ich</b></div>
+      <span class="plus">+</span>
+      <div class="fbox f3"><small>всё остальное</small><b>krank</b></div>
+      <span class="plus">+</span>
+      <div class="fbox f4"><small>глагол</small><b>bin</b></div>
+    </div>
+
+    <div class="three-lines reveal">
+      <p>… <b>weil</b> ich krank <span class="v">bin</span>.</p>
+      <p>… <b>da</b> ich krank <span class="v">bin</span>.</p>
+      <p>… <b>obwohl</b> ich müde <span class="v">bin</span>.</p>
+    </div>
+    <p class="center-note reveal">Запомнил один раз. Работает три раза.</p>
+
+    <!-- ДИАГРАММА: ГДЕ СТОИТ ГЛАГОЛ -->
+    <div class="slotmap reveal" id="slotmap">
+      <h3 class="slotmap-title">Где сидит глагол в трёх случаях</h3>
+
+      <div class="sm-row" data-row="0">
+        <span class="sm-tag">Главное</span>
+        <div class="sm-slots">
+          <span class="sm-s">Ich</span>
+          <span class="sm-s sm-verb">bin</span>
+          <span class="sm-s">krank</span>
+          <span class="sm-s sm-empty"></span>
+        </div>
+        <span class="sm-note">место <b>2</b></span>
+      </div>
+
+      <div class="sm-row" data-row="1">
+        <span class="sm-tag">Придаточное</span>
+        <div class="sm-slots">
+          <span class="sm-s sm-conj">weil</span>
+          <span class="sm-s">ich</span>
+          <span class="sm-s">krank</span>
+          <span class="sm-s sm-verb">bin</span>
+        </div>
+        <span class="sm-note">в <b>конец</b></span>
+      </div>
+
+      <div class="sm-row" data-row="2">
+        <span class="sm-tag">Придаточное впереди</span>
+        <div class="sm-slots">
+          <span class="sm-s sm-block">Weil ich krank bin</span>
+          <span class="sm-s sm-verb">bleibe</span>
+          <span class="sm-s">ich</span>
+          <span class="sm-s">zu Hause</span>
+        </div>
+        <span class="sm-note">снова место <b>2</b></span>
+      </div>
+
+      <div class="sm-track"><span class="sm-runner" id="smRunner"></span></div>
+      <p class="slotmap-cap">Синим подсвечен глагол. Смотри, как он ездит по строке — и всё встанет на место.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ПОДВОХ: ИНВЕРСИЯ ============ -->
+<section class="step dark" id="podvoh">
+  <div class="flyby fb-alt" data-stop="ПОДВОХ">
+    <svg class="fb-svg" viewBox="0 0 1200 110" preserveAspectRatio="none" aria-hidden="true">
+      <path class="fb-trail" d="M1220 84 C 880 84, 560 32, -20 26"/>
+    </svg>
+    <span class="fb-plane">✈</span>
+    <span class="fb-pin"></span>
+    <span class="fb-badge"><i>следующая остановка</i><b>ПОДВОХ</b></span>
+  </div>
+  <div class="wrap">
+    <div class="step-head reveal">
+      <span class="step-num">03</span>
+      <h2 class="display sec-title">ПОДВОХ. ПРИДАТОЧНОЕ ВПЕРЁД</h2>
+    </div>
+
+    <div class="cols">
+      <div class="col reveal">
+        <p>Придаточное можно поставить первым. Особенно это любит <em>da</em>.</p>
+        <p>И тут ловушка. Когда придаточное идёт первым, оно занимает первое место <b>целиком</b>. Всё, вся конструкция это одно место.</p>
+        <p>А в главном предложении немецкий глагол сидит строго на втором. Значит сразу после запятой выходит глагол. И только потом подлежащее.</p>
+        <div class="verdict">
+          <p class="bad"><span>✗</span> Da ich krank bin, <b>ich bleibe</b> zu Hause.</p>
+          <p class="good"><span>✓</span> Da ich krank bin, <b>bleibe ich</b> zu Hause.</p>
+        </div>
+        <p>Работает со всеми тремя:</p>
+        <p><em>Weil ich krank bin, <b>bleibe ich</b> zu Hause.</em><br>
+           <em>Obwohl ich müde bin, <b>gehe ich</b> spazieren.</em></p>
+      </div>
+
+      <div class="col reveal">
+        <div class="slots">
+          <div class="slot-row">
+            <div class="slot s1"><small>место 1</small><b>Da ich krank bin</b><i>всё придаточное</i></div>
+            <div class="slot s2"><small>место 2</small><b>bleibe</b><i>глагол</i></div>
+            <div class="slot s3"><small>дальше</small><b>ich zu Hause</b><i>остальное</i></div>
+          </div>
+          <p class="slot-cap">Одно придаточное = одно место. Дальше сразу глагол.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ОШИБКИ ============ -->
+<!-- ============ СРАВНЕНИЕ ЧЕТЫРЁХ ============ -->
+<section class="step sand" id="sravnenie">
+  <div class="wrap">
+    <div class="step-head reveal">
+      <span class="step-num">04</span>
+      <h2 class="display sec-title">ЧЕТЫРЕ СОЮЗА В ОДНОЙ ТАБЛИЦЕ</h2>
+    </div>
+    <p class="reveal cmp-lead">Три наших плюс denn, потому что его путают с weil чаще всего.
+      Клетки заполняются по очереди — смотри, где ломается строй.</p>
+
+    <div class="cmp reveal" id="cmp">
+      <div class="cmp-row cmp-head">
+        <span class="cmp-lab"></span>
+        <span class="cmp-c cmp-w">weil</span>
+        <span class="cmp-c cmp-w">da</span>
+        <span class="cmp-c cmp-w cmp-alt">denn</span>
+        <span class="cmp-c cmp-w">obwohl</span>
+      </div>
+      <div class="cmp-row">
+        <span class="cmp-lab">Что вводит</span>
+        <span class="cmp-c">причина</span><span class="cmp-c">причина</span>
+        <span class="cmp-c">причина</span><span class="cmp-c hi">уступка</span>
+      </div>
+      <div class="cmp-row">
+        <span class="cmp-lab">Гонит глагол в конец</span>
+        <span class="cmp-c yes">да</span><span class="cmp-c yes">да</span>
+        <span class="cmp-c no">нет</span><span class="cmp-c yes">да</span>
+      </div>
+      <div class="cmp-row">
+        <span class="cmp-lab">Может открывать фразу</span>
+        <span class="cmp-c yes">да</span><span class="cmp-c yes">чаще всего</span>
+        <span class="cmp-c no">никогда</span><span class="cmp-c yes">да</span>
+      </div>
+      <div class="cmp-row">
+        <span class="cmp-lab">Порядок после союза</span>
+        <span class="cmp-c">подл. … глагол</span><span class="cmp-c">подл. … глагол</span>
+        <span class="cmp-c no">как в главном</span><span class="cmp-c">подл. … глагол</span>
+      </div>
+    </div>
+
+    <p class="cmp-punch reveal">Один столбец выбивается. <b>Denn ничего не двигает.</b>
+      Он просто сцепляет два обычных предложения и уходит.</p>
+
+    <!-- ШКАЛА РЕГИСТРА -->
+    <div class="scale reveal" id="scale">
+      <h3 class="scale-title">Weil или da — вопрос не правила, а звучания</h3>
+      <div class="scale-bar">
+        <span class="scale-axis"></span>
+        <span class="scale-mark m-weil" data-pos="26"><b>weil</b><i>разговор, объяснение вслух</i></span>
+        <span class="scale-mark m-da" data-pos="76"><b>da</b><i>письмо, заявление, отчёт</i></span>
+      </div>
+      <div class="scale-ends"><span>живая речь</span><span>письменный текст</span></div>
+      <p class="scale-note">Грамматика у них одинаковая. Разница только в том, как фраза ощущается.
+        Weil сообщает новость. Da напоминает то, что и так известно.</p>
+    </div>
+  </div>
+</section>
+
+<section class="step sand" id="oshibki">
+  <div class="flyby" data-stop="ОШИБКИ">
+    <svg class="fb-svg" viewBox="0 0 1200 110" preserveAspectRatio="none" aria-hidden="true">
+      <path class="fb-trail" d="M-20 86 C 320 86, 640 30, 1220 24"/>
+    </svg>
+    <span class="fb-plane">✈</span>
+    <span class="fb-pin"></span>
+    <span class="fb-badge"><i>следующая остановка</i><b>ОШИБКИ</b></span>
+  </div>
+  <div class="wrap">
+    <div class="step-head reveal">
+      <span class="step-num">05</span>
+      <h2 class="display sec-title">ПЯТЬ СПОСОБОВ ОБЛАЖАТЬСЯ</h2>
+    </div>
+
+    <div class="mistakes">
+      <article class="mist reveal">
+        <span class="mnum">1</span>
+        <h3>Перепутать причину и уступку</h3>
+        <p class="bad-line">Ich gehe spazieren, <b>weil</b> ich müde bin.</p>
+        <p>Грамматика идеальная. Смысл идиотский. Ты только что сказал, что гуляешь <em>по причине</em> усталости.</p>
+        <p class="fix">Устал, но всё равно пошёл → <b>obwohl</b>.</p>
+      </article>
+
+      <article class="mist reveal">
+        <span class="mnum">2</span>
+        <h3>Забыть отправить глагол в конец</h3>
+        <p class="bad-line">…, weil ich <b>bin</b> krank.</p>
+        <p>Самая частая ошибка русскоязычных. Мозг тянет глагол на привычное место. Ловите себя за руку.</p>
+        <p class="fix">…, weil ich krank <b>bin</b>.</p>
+      </article>
+
+      <article class="mist reveal">
+        <span class="mnum">3</span>
+        <h3>Спутать weil и denn</h3>
+        <p>Denn тоже переводится «потому что». Но denn ничего не двигает.</p>
+        <p class="good-line">Ich bleibe zu Hause, <b>denn</b> ich <b>bin</b> krank.</p>
+        <p class="fix">Denn это союз-гость, он не трогает мебель. Weil — хозяин, он двигает глагол.</p>
+      </article>
+
+      <article class="mist reveal">
+        <span class="mnum">4</span>
+        <h3>Копировать разговорную речь</h3>
+        <p>Немцы в живой речи иногда говорят <em>weil ich bin krank</em>. Ты это услышишь. Тысячу раз.</p>
+        <p class="fix">Не повторяй. На экзамене и в письме за это снимают. Слушай улицу, пиши по правилу.</p>
+      </article>
+
+      <article class="mist reveal">
+        <span class="mnum">5</span>
+        <h3>Потерять запятую</h3>
+        <p>В немецком запятая перед придаточным обязательна. Не по настроению, не по вкусу.</p>
+        <p class="fix">Есть weil, da, obwohl — есть запятая. Всегда.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ЗАПОМИНАЛКА ============ -->
+<section class="step memo" id="memo">
+  <div class="wrap narrow">
+    <p class="script script-lead reveal">Не учи таблицу</p>
+    <h2 class="display sec-title big-title reveal">ЗАПОМИНАЛКА</h2>
+    <div class="memo-box reveal">
+      <p class="memo-rule"><span>Правило</span> После weil, da, obwohl глагол уходит в конец. Всегда.</p>
+      <p class="memo-rule"><span>Поправка 1</span> Da любит стоять первым. После запятой сразу глагол.</p>
+      <p class="memo-rule"><span>Поправка 2</span> Obwohl это не «почему», а «вопреки».</p>
+    </div>
+    <p class="reveal center-note">Одно правило и две поправки. Всё.</p>
+  </div>
+</section>
+
+<!-- ============ ТРЕНАЖЁР ============ -->
+<section class="step peach" id="trener">
+  <div class="flyby fb-alt" data-stop="ТРЕНАЖЁР">
+    <svg class="fb-svg" viewBox="0 0 1200 110" preserveAspectRatio="none" aria-hidden="true">
+      <path class="fb-trail" d="M1220 84 C 880 84, 560 32, -20 26"/>
+    </svg>
+    <span class="fb-plane">✈</span>
+    <span class="fb-pin"></span>
+    <span class="fb-badge"><i>посадка</i><b>ТРЕНАЖЁР</b></span>
+  </div>
+  <div class="wrap">
+    <div class="step-head reveal">
+      <span class="step-num">06</span>
+      <h2 class="display sec-title">ТРЕНАЖЁР</h2>
+    </div>
+
+    <div class="trainer">
+      <!-- КОНСТРУКТОР -->
+      <div class="tr-card reveal">
+        <h3 class="tr-title">Собери предложение</h3>
+        <p class="tr-task" id="builderTask">—</p>
+        <div class="build-slot" id="buildSlot"><span class="slot-ph">кликай по словам ниже</span></div>
+        <div class="build-bank" id="buildBank"></div>
+        <div class="tr-actions">
+          <button class="ghost-btn" id="builderReset">Сброс</button>
+          <button class="pill magnet" id="builderCheck">ПРОВЕРИТЬ</button>
+        </div>
+        <p class="tr-feedback" id="builderFeedback"></p>
+      </div>
+
+      <!-- КВИЗ -->
+      <div class="tr-card reveal">
+        <div class="quiz-top">
+          <h3 class="tr-title">Квиз на 8 вопросов</h3>
+          <span class="quiz-cat" id="quizCat">—</span>
+        </div>
+        <div class="quiz-progress"><span id="quizBar"></span></div>
+        <p class="quiz-q" id="quizQ">—</p>
+        <div class="quiz-opts" id="quizOpts"></div>
+        <p class="tr-feedback" id="quizFeedback"></p>
+        <div class="tr-actions">
+          <span class="quiz-score" id="quizScore">0 / 8</span>
+          <button class="pill magnet" id="quizNext">ДАЛЬШЕ <span class="ar">➤</span></button>
+        </div>
+      </div>
+
+      <!-- ЖИВОЙ ГРАФИК РЕЗУЛЬТАТА -->
+      <div class="tr-card tr-wide reveal">
+        <h3 class="tr-title">Разбор полёта</h3>
+        <p class="tr-task">График собирается из твоих ответов. Видно, какая тема провисает.</p>
+        <div class="res-wrap">
+          <div class="res-bars" id="resBars"></div>
+          <div class="res-side">
+            <div class="gauge" id="gauge">
+              <svg viewBox="0 0 130 130">
+                <circle class="g-bg" cx="65" cy="65" r="56"/>
+                <circle class="g-fg" id="gFg" cx="65" cy="65" r="56"/>
+              </svg>
+              <span class="g-txt" id="gTxt">0%</span>
+            </div>
+            <p class="res-note" id="resNote">Ответь на первый вопрос — приборы оживут.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ИТОГ ============ -->
+<section class="post final">
+  <div class="wrap narrow">
+    <p class="reveal big">Три слова. Один механизм. Глагол в конце.</p>
+    <p class="reveal">Не учи таблицу. Скажи вслух десять раз <em>weil ich müde bin</em>. Пока рот не привыкнет.</p>
+    <p class="reveal">Потом ещё десять раз <em>obwohl ich müde bin</em>. Чтобы почувствовать разницу телом, а не глазами.</p>
+    <p class="reveal">Немецкий не про правила. Немецкий про порядок. А порядок ставится языком, не глазами.</p>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <img src="../assets/logo.png" alt="Stellas">
+      <span>Stellas <b>Deutsch</b></span>
+    </div>
+    <nav class="foot-nav">
+      <a href="./">Weil · Da · Obwohl</a>
+      <a href="../wo-wohin/">Akkusativ или Dativ</a>
+    </nav>
+    <a href="https://t.me/stellas_d" target="_blank" rel="noopener">@stellas_d</a>
+  </div>
+</footer>
+
+<script src="../app.js"></script>
+</body>
+</html>
